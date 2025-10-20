@@ -1,0 +1,39 @@
+/* ================== Styles personnalisés ================== */
+
+/* Section héros */
+.hero {
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+}
+
+/* Texte de la section héros */
+.hero h1, .hero p {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+/* Bouton héros */
+.hero .btn-warning {
+    font-weight: bold;
+    padding: 10px 25px;
+}
+
+/* Cards menu */
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer a:hover {
+    color: #ffc107;
+}

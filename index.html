@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Tunisien - La Médina</title>
+    <link rel="shortcut icon" href="assets/restaurant-building.png" type="image/icon">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================== Section Barre de navigation ================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">La Médina</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================== Section Héros ================== -->
+<section class="hero position-relative">
+    <img src="https://images.unsplash.com/photo-1670213545271-2eb6e752bf3c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470"
+        class="w-100 h-100 object-fit-cover" alt="restaurant la medina">
+    <div class="position-absolute top-50 start-50 translate-middle text-white text-center hero-content">
+        <h1 class="display-4 fw-bold">Découvrez les saveurs de la Tunisie</h1>
+        <p class="lead">Des plats traditionnels préparés avec amour</p>
+        <a href="#menu" class="btn btn-warning btn-lg mt-3">Voir le Menu</a>
+    </div>
+</section>
+
+    <!-- ================== Section Menu ================== -->
+    <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Notre Menu</h2>
+            <div class="row g-4">
+                <!-- Plat 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/coscous tunisien.jpg" class="card-img-top" alt="Couscous">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Couscous</h5>
+                            <p class="card-text">Plat traditionnel tunisien à base de semoule et de légumes.</p>
+                            <p class="fw-bold">15 DT</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Plat 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/brik.jpg" class="card-img-top" alt="Brik">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Brik à l'œuf</h5>
+                            <p class="card-text">Feuilleté croustillant avec œuf et thon, spécialité tunisienne.</p>
+                            <p class="fw-bold">6 DT</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Plat 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/salade mechouia.jpg" class="card-img-top" alt="Salade Mechouia">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Salade Mechouia</h5>
+                            <p class="card-text">Salade de poivrons grillés, tomates, ail et huile d'olive.</p>
+                            <p class="fw-bold">8 DT</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================== Section À propos de nous ================== -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">À propos de nous</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="assets/restaurant la medina.jpg" class="img-fluid rounded shadow" alt="Restaurant">
+                </div>
+                <div class="col-md-6">
+                    <p>La Médina est un restaurant tunisien situé au cœur de la ville. Nous proposons une expérience culinaire authentique avec des plats traditionnels préparés avec des ingrédients locaux frais. Notre équipe passionnée vous accueille pour découvrir les saveurs uniques de la Tunisie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================== Section Contact ================== -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Contactez-nous</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom</label>
+                            <input type="text" class="form-control" id="name" placeholder="Votre nom">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Votre email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Votre message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================== Footer ================== -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2025 La Médina. Tous droits réservés.</p>
+            <div class="mt-2">
+                <a href="#" class="text-white mx-2"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
